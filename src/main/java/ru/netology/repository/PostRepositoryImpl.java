@@ -1,12 +1,13 @@
 package ru.netology.repository;
 
+import org.springframework.stereotype.Repository;
 import ru.netology.model.Post;
 
 import java.util.List;
 import java.util.Optional;
 import java.util.concurrent.CopyOnWriteArrayList;
 
-// Stub
+@Repository
 public class PostRepositoryImpl implements PostRepository {
 
     private CopyOnWriteArrayList<Post> webData = new CopyOnWriteArrayList<>();
